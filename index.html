@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>連鎖加盟招商總部 - 複製成功的獲利模組</title>
+    <!-- 載入 Tailwind CSS (含表單外掛) -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            darkest: '#121212', /* 主背景：碳黑 */
+                            dark: '#1A1A1A',    /* 區塊背景：深灰 */
+                            card: '#242424',    /* 卡片背景 */
+                            gold: '#D4AF37',    /* 點綴色：暖金 (呼應吉拿棒與燈光) */
+                            goldHover: '#AA8B2C'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 匠人風格強調俐落矩形，全網頁除必要外，皆不使用圓角 (border-radius) */
+        * { border-radius: 0px !important; }
+    </style>
+</head>
+<body class="bg-brand-darkest text-gray-100 font-sans antialiased selection:bg-brand-gold selection:text-brand-darkest">
+
+    <!-- 1. 導覽列 (Navbar) -->
+    <nav class="sticky top-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-gray-800 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold tracking-widest text-brand-gold border-l-4 border-brand-gold pl-3">
+                CHURROS <span class="text-white font-light">威廉DEMO</span>
+            </div>
+            <a href="#join-us" class="bg-brand-gold text-brand-darkest px-5 py-2 text-sm font-semibold hover:bg-brand-goldHover transition duration-300">
+                立即預約考察
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section (主視覺區) -->
+    <header class="relative min-h-[85vh] flex items-center justify-center bg-cover bg-center px-6" style="background-image: linear-gradient(to bottom, rgba(18,18,18,0.8), rgba(18,18,18,1)), url('https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1920&q=80');">
+        <div class="max-w-4xl mx-auto text-center border border-gray-800 bg-brand-dark/60 p-8 md:p-16 backdrop-blur-sm">
+            <span class="text-brand-gold tracking-[0.3em] text-xs font-semibold uppercase block mb-4">Franchise Partnership</span>
+            <h1 class="text-3xl md:text-5xl font-bold tracking-tight leading-tight mb-6">
+                不只是賣產品，<br class="hidden md:block">我們在複製一個<span class="text-brand-gold">成功的獲利模組</span>
+            </h1>
+            <p class="text-gray-400 text-sm md:text-lg max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                低操作門檻、高毛利回報。我們將繁瑣的餐飲製程轉化為全電氣化、模組化的標準流程。誠邀具備匠人精神的夥伴，共同開創下一波排隊浪潮。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#products-section" class="border border-gray-600 hover:border-brand-gold text-white px-8 py-3 text-sm font-medium transition duration-300">
+                    瀏覽核心產品
+                </a>
+                <a href="#join-us" class="bg-brand-gold text-brand-darkest hover:bg-brand-goldHover px-8 py-3 text-sm font-bold transition duration-300 shadow-lg">
+                    索取加盟簡報
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Advantage Block (核心優勢 - 三大矩形方塊) -->
+    <section class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold tracking-widest border-b-2 border-brand-gold inline-block pb-3">加盟核心優勢</h2>
+        </div>
+        
+        <!-- 使用 Grid 佈局，手機 1 欄、電腦 3 欄，完美適應不跑版 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- 優勢 1 -->
+            <div class="bg-brand-dark border border-gray-800 p-8 hover:border-brand-gold/50 transition duration-300">
+                <div class="text-brand-gold text-3xl font-mono mb-4">01</div>
+                <h3 class="text-xl font-semibold mb-3 text-white tracking-wide">極簡標準化流程</h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                    免經驗、免請大廚。核心製程完全電氣化與模組化設備，3天即可完成人員培訓，完美掌握每條吉拿棒的酥脆品質。
+                </p>
+            </div>
+            <!-- 優勢 2 -->
+            <div class="bg-brand-dark border border-gray-800 p-8 hover:border-brand-gold/50 transition duration-300">
+                <div class="text-brand-gold text-3xl font-mono mb-4">02</div>
+                <h3 class="text-xl font-semibold mb-3 text-white tracking-wide">高毛利結構獲利</h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                    總部精準控制原物料供應鏈與在地生產，剔除不必要的成本損耗，產品平均毛利率高達 <span class="text-brand-gold font-semibold">60%–65%</span> 以上。
+                </p>
+            </div>
+            <!-- 優勢 3 -->
+            <div class="bg-brand-dark border border-gray-800 p-8 hover:border-brand-gold/50 transition duration-300">
+                <div class="text-brand-gold text-3xl font-mono mb-4">03</div>
+                <h3 class="text-xl font-semibold mb-3 text-white tracking-wide">高彈性空間選址</h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                    店型可大可小。無論是進駐高流量交通商圈、觀光景點園區（如小巨蛋、新樂園），或外帶街邊店，皆有標準空間設計模組可直接套用。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Product Database (動態產品展示牆) -->
+    <section id="products-section" class="py-20 px-6 bg-brand-dark border-y border-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-widest border-b-2 border-brand-gold inline-block pb-3">明星產品矩陣</h2>
+                <p class="text-gray-400 text-xs md:text-sm mt-4 font-light">高點單率、快速製程，為您的門店穩定創造現金流</p>
+            </div>
+
+            <!-- JavaScript 會自動將產品渲染到這個 ID 容器中 -->
+            <div id="product-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 讀取中備用畫面 -->
+                <p class="text-center text-gray-500 col-span-full">產品載入中...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Join Us Form (意願收集與 Google 表單整合區) -->
+    <section id="join-us" class="py-20 px-6 max-w-4xl mx-auto">
+        <div class="border border-gray-800 bg-brand-dark p-8 md:p-12">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-white tracking-wider">開啟您的創富計畫</h2>
+                <p class="text-gray-400 text-sm mt-3 font-light">留下您的聯絡資訊，招商經理將於 24 小時內與您聯繫並提供完整財務分析簡報。</p>
+            </div>
+
+            <!-- 
+              實戰建議：
+              將下方的 action 網址替換為你的 Google Form 送出連結，或使用 Formspree 免費後端 API。
+              目前為靜態展示，點擊後會彈出提示。
+            -->
+            <form onsubmit="alert('感謝您的登記！此處未來可直接連動 Google 表單，自動將名單匯入試算表中。'); return false;" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-medium mb-2">夥伴姓名 *</label>
+                        <input type="text" required class="w-full bg-brand-darkest border-gray-700 text-gray-200 focus:border-brand-gold focus:ring-0 text-sm py-3 px-4">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-medium mb-2">聯絡電話 *</label>
+                        <input type="tel" required class="w-full bg-brand-darkest border-gray-700 text-gray-200 focus:border-brand-gold focus:ring-0 text-sm py-3 px-4">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-medium mb-2">預計擬加盟地區</label>
+                        <input type="text" placeholder="例如：台北市信義區" class="w-full bg-brand-darkest border-gray-700 text-gray-400 focus:border-brand-gold focus:ring-0 text-sm py-3 px-4">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-medium mb-2">準備創業資金規模</label>
+                        <select class="w-full bg-brand-darkest border-gray-700 text-gray-400 focus:border-brand-gold focus:ring-0 text-sm py-3 px-4">
+                            <option>50 萬以下</option>
+                            <option>50 萬 ~ 100 萬</option>
+                            <option>100 萬 ~ 200 萬</option>
+                            <option>200 萬以上</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-medium mb-2">備註 / 期望碰面時間</label>
+                    <textarea rows="4" class="w-full bg-brand-darkest border-gray-700 text-gray-200 focus:border-brand-gold focus:ring-0 text-sm py-3 px-4"></textarea>
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-brand-gold text-brand-darkest font-bold tracking-widest uppercase py-4 hover:bg-brand-goldHover transition duration-300">
+                        提交加盟意願申請
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. Footer (頁尾) -->
+    <footer class="bg-black py-8 px-6 text-center text-xs text-gray-600 border-t border-gray-950">
+        <p>&copy; 2026 CHURROS 連鎖總部 威廉DEMO. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript 資料處理與響應式渲染 -->
+    <script>
+        // 核心產品資料庫（工程師/管理員未來只需修改這裡的陣列，網頁即自動同步新增產品）
+        const productsData = [
+            {
+                id: 1,
+                name: "經典肉桂糖吉拿棒",
+                margin: "毛利 68%",
+                time: "製程 45秒",
+                desc: "正宗西班牙工藝配方，外脆內軟不油膩。全台門店常年銷量總冠軍，原物料耗損極低。",
+                imgUrl: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                name: "濃郁苦甜黑巧吉拿沾醬組合",
+                margin: "毛利 65%",
+                time: "製程 60秒",
+                desc: "採用高純度進口比利時巧克力調配沾醬，大幅提升單點客單價，深受高消費力年輕族群喜愛。",
+                imgUrl: "https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                name: "炙燒微燻焦糖吉拿雪糕",
+                margin: "毛利 62%",
+                time: "製程 90秒",
+                desc: "跨界冰品創新代表作。現炸酥脆熱吉拿碰上極致冰淇淋，創造絕佳視覺衝擊，社群打卡擴散率極高。",
+                imgUrl: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        // 渲染函數：負責將資料轉換為前端 HTML 矩形方塊
+        function renderProducts() {
+            const container = document.getElementById('product-container');
+            container.innerHTML = ''; // 清空舊內容
+
+            productsData.forEach(product => {
+                // 建立俐落的矩形卡片 HTML
+                const cardHtml = `
+                    <div class="bg-brand-card border border-gray-800 flex flex-col justify-between hover:border-gray-700 transition duration-300">
+                        <div>
+                            <!-- 產品圖片區 (固定高度防排版跑掉) -->
+                            <div class="h-56 w-full overflow-hidden relative bg-gray-900">
+                                <img src="${product.imgUrl}" alt="${product.name}" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition duration-500">
+                                <!-- 吸引加盟主的商機標籤 -->
+                                <div class="absolute top-3 left-3 bg-brand-darkest/90 border border-brand-gold text-brand-gold text-[10px] tracking-widest px-2 py-1 uppercase font-semibold">
+                                    ${product.margin}
+                                </div>
+                                <div class="absolute top-3 right-3 bg-black/70 text-gray-300 text-[10px] tracking-widest px-2 py-1">
+                                    ${product.time}
+                                </div>
+                            </div>
+                            <!-- 文字描述區 -->
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-white tracking-wide mb-2">${product.name}</h3>
+                                <p class="text-gray-400 text-xs leading-relaxed font-light">${product.desc}</p>
+                            </div>
+                        </div>
+                        <!-- 卡片底部按鈕 -->
+                        <div class="p-6 pt-0">
+                            <a href="#join-us" class="block text-center border border-gray-700 hover:border-brand-gold text-xs text-gray-300 hover:text-brand-gold py-2 transition duration-300">
+                                索取此品項獲利分析
+                            </a>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += cardHtml;
+            });
+        }
+
+        // 當網頁載入完成後立刻執行渲染
+        document.addEventListener('DOMContentLoaded', renderProducts);
+    </script>
+</body>
+</html>
